@@ -1,0 +1,8 @@
+{
+  "name": "Restaurant Rent — Restaurant & Event Space Rental Marketplace",
+  "description": "Discover, compare, and book full restaurants, banquet halls, and private event spaces across Pakistan with verified availability, transparent PKR pricing, and online booking management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
